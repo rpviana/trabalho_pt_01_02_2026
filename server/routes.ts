@@ -13,6 +13,11 @@ export async function registerRoutes(
     res.json(items);
   });
 
+  app.get(api.manuscripts.list.path, async (req, res) => {
+    const items = await storage.getManuscripts();
+    res.json(items);
+  });
+
   // Seed data function
   const seedData = async () => {
     const existing = await storage.getAnalysisItems();
@@ -63,20 +68,28 @@ export async function registerRoutes(
           questionText: "Identificação e comentário do recurso expressivo presente no primeiro verso da primeira estrofe.",
           answerText: "O verso “Amar é a eterna inocência” remete para a mesma ideia do verso da primeira estrofe “Sinto-me nascido a cada momento”, onde o sujeito poético apresenta-se a visualizar o mundo como os dos olhos de uma criança, inocentes e puros, pois uma criança não pensa, apenas sente. O último verso “E a única inocência é não pensar…” exprime perfeitamente a benção da inocência presente na infância.",
           order: 6
-        },
-        {
-          stanzaIndex: 3,
-          questionLabel: "2. f)",
-          questionText: "Análise do poema quanto aos seus aspetos formais.",
-          answerText: "Análise do poema quanto aos seus aspetos formais.",
-          order: 7
         }
       ];
 
       for (const item of data) {
         await storage.createAnalysisItem(item);
       }
-      console.log("Database seeded with analysis items mapping to stanzas.");
+    }
+
+    const existingManuscripts = await storage.getManuscripts();
+    if (existingManuscripts.length === 0) {
+      await storage.createManuscript({
+        title: "Manuscrito: 1ª Estrofe",
+        description: "Registo original da primeira estrofe no caderno do poeta.",
+        imageUrl: "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1000",
+        order: 1
+      });
+      await storage.createManuscript({
+        title: "Manuscrito: 2ª, 3ª e 4ª Estrofes",
+        description: "Continuação do poema com as estrofes finais.",
+        imageUrl: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?q=80&w=1000",
+        order: 2
+      });
     }
   };
 
