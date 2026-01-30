@@ -4,6 +4,7 @@ import { analysisItems, type AnalysisItem, type InsertAnalysisItem } from "@shar
 export interface IStorage {
   getAnalysisItems(): Promise<AnalysisItem[]>;
   createAnalysisItem(item: InsertAnalysisItem): Promise<AnalysisItem>;
+  clearAnalysisItems(): Promise<void>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -14,6 +15,11 @@ export class DatabaseStorage implements IStorage {
   async createAnalysisItem(item: InsertAnalysisItem): Promise<AnalysisItem> {
     const [newItem] = await db.insert(analysisItems).values(item).returning();
     return newItem;
+  }
+
+  async clearAnalysisItems(): Promise<void> {
+    const { sql } = await import("drizzle-orm");
+    await db.execute(sql`TRUNCATE TABLE analysis_items RESTART IDENTITY`);
   }
 }
 

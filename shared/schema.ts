@@ -4,6 +4,7 @@ import { z } from "zod";
 
 export const analysisItems = pgTable("analysis_items", {
   id: serial("id").primaryKey(),
+  stanzaIndex: integer("stanza_index").notNull(), // 0, 1, 2, 3
   questionLabel: text("question_label").notNull(), // e.g., "1.", "2. a)"
   questionText: text("question_text").notNull(),
   answerText: text("answer_text").notNull(),

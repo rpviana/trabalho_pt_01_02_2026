@@ -2,18 +2,18 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetDescription } from "
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { useAnalysis } from "@/hooks/use-analysis";
-import { Loader2, PlayCircle } from "lucide-react";
+import { Loader2, Headphones } from "lucide-react";
 import { motion } from "framer-motion";
 
 interface AnalysisSidebarProps {
+  stanzaIndex?: number;
   open: boolean;
   onOpenChange: (open: boolean) => void;
 }
 
-export function AnalysisSidebar({ open, onOpenChange }: AnalysisSidebarProps) {
-  const { data: analysisItems, isLoading } = useAnalysis();
+export function AnalysisSidebar({ stanzaIndex, open, onOpenChange }: AnalysisSidebarProps) {
+  const { data: analysisItems, isLoading } = useAnalysis(stanzaIndex);
 
-  // Sort items by order
   const sortedItems = analysisItems?.sort((a, b) => a.order - b.order);
 
   return (
@@ -22,39 +22,32 @@ export function AnalysisSidebar({ open, onOpenChange }: AnalysisSidebarProps) {
         <div className="h-full flex flex-col bg-white/80 backdrop-blur-xl">
           <SheetHeader className="p-6 pb-2 border-b border-border/40">
             <SheetTitle className="font-serif text-2xl font-normal text-foreground">
-              Análise Literária
+              {stanzaIndex !== undefined ? `Análise: ${stanzaIndex + 1}ª Estrofe` : 'Análise Literária'}
             </SheetTitle>
             <SheetDescription className="text-muted-foreground font-sans">
-              Exploração detalhada da primeira estrofe e temas fundamentais.
+              Exploração detalhada dos temas e sensações de Caeiro.
             </SheetDescription>
           </SheetHeader>
 
           <ScrollArea className="flex-1 p-6">
             <div className="space-y-8 pb-10">
-              {/* Video Section */}
+              {/* Audio Section */}
               <section className="space-y-4">
                 <h3 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground flex items-center gap-2">
-                  <PlayCircle className="w-4 h-4" />
-                  Recitação
+                  <Headphones className="w-4 h-4" />
+                  Áudio da Leitura
                 </h3>
-                <div className="aspect-video w-full rounded-xl overflow-hidden bg-neutral-100 border border-border shadow-inner relative group">
-                  {/* Placeholder for video - in production this would be a real source */}
-                  <video 
+                <div className="w-full p-4 rounded-xl bg-secondary/30 border border-border flex items-center gap-4">
+                  <audio 
                     controls 
-                    className="w-full h-full object-cover"
-                    poster="https://images.unsplash.com/photo-1541963463532-d68292c34b19?q=80&w=1000&auto=format&fit=crop"
+                    className="w-full"
+                    src={`/audio/stanza-${stanzaIndex}.mp3`}
                   >
-                    <source src="/assets/recitation.mp4" type="video/mp4" />
-                    Seu navegador não suporta a reprodução de vídeo.
-                  </video>
-                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <div className="bg-black/20 p-4 rounded-full backdrop-blur-sm">
-                      <PlayCircle className="w-12 h-12 text-white/90" />
-                    </div>
-                  </div>
+                    Seu navegador não suporta a reprodução de áudio.
+                  </audio>
                 </div>
                 <p className="text-xs text-muted-foreground italic">
-                  *Vídeo demonstrativo da recitação da primeira estrofe.
+                  *Reprodutor de áudio para a leitura expressiva.
                 </p>
               </section>
 
@@ -69,6 +62,8 @@ export function AnalysisSidebar({ open, onOpenChange }: AnalysisSidebarProps) {
                     <Loader2 className="w-8 h-8 animate-spin text-primary" />
                     <p className="text-sm">Carregando análise...</p>
                   </div>
+                ) : sortedItems?.length === 0 ? (
+                  <p className="text-sm text-muted-foreground italic">Nenhuma análise disponível para esta estrofe.</p>
                 ) : (
                   <Accordion type="single" collapsible className="w-full space-y-4">
                     {sortedItems?.map((item, index) => (
