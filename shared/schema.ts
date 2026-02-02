@@ -23,4 +23,6 @@ export const insertAnalysisItemSchema = createInsertSchema(analysisItems).omit({
 export const insertManuscriptSchema = createInsertSchema(manuscripts).omit({ id: true });
 
 export type AnalysisItem = typeof analysisItems.$inferSelect;
+export type InsertAnalysisItem = z.infer<typeof insertAnalysisItemSchema>;
 export type Manuscript = typeof manuscripts.$inferSelect;
+export type InsertManuscript = z.infer<typeof insertManuscriptSchema>;
