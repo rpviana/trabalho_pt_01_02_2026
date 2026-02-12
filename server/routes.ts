@@ -75,10 +75,24 @@ export async function registerRoutes(
         // Manuscritos - Estrofe 1 (index 11)
         {
           stanzaIndex: 11,
-          questionLabel: "Análise",
-          questionText: "Análise da Estrofe 1",
-          answerText: "Nesta primeira estrofe, o sujeito poético define desde logo a sua forma de estar no mundo. Ao dizer “O meu olhar é nítido como um girassol”, recorre a uma comparação que sublinha a clareza, a simplicidade e a naturalidade do seu olhar. Tal como o girassol se orienta naturalmente para a luz, também o eu poético olha a realidade sem filtros intelectuais ou simbólicos.\n\nQuando afirma “Tenho o costume de andar pelas estradas”, surge a deambulação como um elemento essencial da sua visão. O ato de caminhar não é apenas físico: é através do movimento que o sujeito poético se expõe ao mundo. Ao andar, ele vê; e ao ver, constrói a sua relação direta com a realidade. A visão nasce do contacto contínuo com o espaço percorrido, não da reflexão parada.\n\nA enumeração “olhando para a direita e para a esquerda, / E de vez em quando olhando para trás” mostra uma observação total e aberta. Esta deambulação permite-lhe uma visão múltipla e completa: nada é ignorado, tudo pode ser visto. Assim, ver e andar estão intimamente ligados, porque o conhecimento do mundo resulta da experiência sensorial do percurso, e não de uma análise abstrata.\n\nQuando o sujeito poético afirma “E o que vejo a cada momento / É aquilo que nunca antes eu tinha visto”, reforça-se a ideia de que cada passo gera uma nova perceção. O movimento constante faz com que cada visão seja inédita, even em lugares já percorridos. Caminhar é, portanto, condição para a renovação do olhar.\n\nPor fim, “E eu sei dar por isso muito bem…” revela a consciência dessa ligação entre visão e deambulação. O eu poético sabe que é através do andar, do olhar atento e do contacto direto com o mundo que apreende a realidade tal como ela é.",
-          order: 1
+          questionLabel: "Interpretação",
+          questionText: "2. a) A Deambulação e a Visão",
+          answerText: "Quando afirma “Tenho o costume de andar pelas estradas”, surge a deambulação como um elemento essencial da sua visão. O ato de caminhar não é apenas físico: é através do movimento que o sujeito poético se expõe ao mundo. Ao andar, ele vê; e ao ver, constrói a sua relação direta com a realidade. A visão nasce do contacto contínuo com o espaço percorrido, não da reflexão parada.",
+          order: 1,
+        },
+        {
+          stanzaIndex: 11,
+          questionLabel: "Interpretação",
+          questionText: "2. e) Recurso expressivo e Significado",
+          answerText: "O recurso expressivo é uma comparação e o significado do sujeito poético estar a comparar o seu olhar como a nitidez de um girassol é o facto do girassol ter um \"olhar\" nitido só para o sol e sem pensar em mais nada e o sujeito poético compara isso com o seu olhar para a natureza",
+          order: 2
+        },
+        {
+          stanzaIndex: 11,
+          questionLabel: "Interpretação",
+          questionText: "2. f) Aspetos Formais",
+          answerText: "O poema é escrito em verso livre, sem métrica regular nem esquema de rimas fixo. Os versos têm extensão variável, o que dá um ritmo mais natural e próximo da fala.\n\nA linguagem é simples, clara e objetiva, com vocabulário acessível e frases maioritariamente declarativas. Há poucos recursos expressivos complexos, destacando-se sobretudo a comparação no primeiro verso (“nítido como um girassol”) e algumas repetições que reforçam ideias.\n\nNo geral, a simplicidade formal acompanha a visão de Caeiro: uma poesia direta, sem ornamentação, que procura mostrar a realidade tal como é.",
+          order: 3
         },
         // Manuscritos - Estrofes 2, 3, 4 (index 10)
         {

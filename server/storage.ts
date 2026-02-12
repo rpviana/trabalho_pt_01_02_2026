@@ -68,7 +68,7 @@ export class MemStorage implements IStorage {
       stanzaIndex: 10,
       questionLabel: "Introdução",
       questionText: "Resposta à Pergunta 1",
-      answerText: "As principais ideias do poema são: deambulação e comunhão com a Natureza, através de comparações a elementos da natureza e descrições de caminhadas. O sensacionismo, através de vislumbres, com ênfase nos verbos “olhar” e “ver” e apreciação do momento presente. A recusa do pensamento metafísico, afirmando que “pensar é não compreender…”.",
+      answerText: "As principais ideias do poema são: deambulação e comunhão com a Natureza, através de comparações a elementos da natureza e descrições de caminhadas. O sensacionismo, através de vislumbres, com ênfase nos verbos \u201Colhar\u201D e \u201Cver\u201D e apreciação do momento presente. A recusa do pensamento metafísico, afirmando que \u201Cpensar é não compreender\u2026\u201D.",
       order: 1,
     },
     {
@@ -76,7 +76,7 @@ export class MemStorage implements IStorage {
       stanzaIndex: 10,
       questionLabel: "Interpretação",
       questionText: "Respostas às perguntas 2:\n\nb) Ênfase nos verbos 'olhar' e 'ver'",
-      answerText: "A segunda estrofe, tal como a primeira, inicia com uma comparação a uma planta — elemento da Natureza. Esta comparação serve tanto para realçar a apreciação da Natureza, a primação dos sentidos, neste caso, a visão, sentimento expressado através do uso do verbo “ver”, como também a defesa do objetivismo e crença do “Mundo” (realidade) tal como ele é, sem pensar que poderia ser diferente. Esta crença e aceitação da realidade, estende-se pelo resto da estrofe. Em versos como “Porque pensar é não compreender”, o heterónimo afirma que a racionalização só cria confusão a quem pensa, assim afastando-se da aceitação objetiva da realidade, ya que o “O Mundo não se fez para pensarmos nele”. Alberto Caeiro também afirma que a necessidade de pensamento, provém da falta de agarro aos sentidos e apreciação dos mesmos com a metáfora “estar doente dos olhos” onde a doença se refere a esta privação do sentir. Para finalizar a estrofe, o verso 18 sintetiza a conceção objetiva da realidade que o eu lírico apresenta, uma realidade em que a aceitamos como ela é, estando de acordo total de como o Mundo é, em que usamos o sensacionismo para apreciar, admirar e deambular por este Mundo (o poema remete novamente para o uso do verbo “olhar” para exprimir esta ideia).",
+      answerText: "A segunda estrofe, tal como a primeira, inicia com uma comparação a uma planta \u2014 elemento da Natureza. Esta comparação serve tanto para realçar a apreciação da Natureza, a primação dos sentidos, neste caso, a visão, sentimento expressado através do uso do verbo \u201Cver\u201D, como também a defesa do objetivismo e crença do \u201CMundo\u201D (realidade) tal como ele é, sem pensar que poderia ser diferente. Esta crença e aceitação da realidade, estende-se pelo resto da estrofe. Em versos como \u201CPorque pensar é não compreender\u201D, o heterónimo afirma que a racionalização só cria confusão a quem pensa, assim afastando-se da aceitação objetiva da realidade, ya que o \u201CO Mundo não se fez para pensarmos nele\u201D. Alberto Caeiro também afirma que a necessidade de pensamento, provém da falta de agarro aos sentidos e apreciação dos mesmos com a metáfora \u201Cestar doente dos olhos\u201D onde a doença se refere a esta privação do sentir. Para finalizar a estrofe, o verso 18 sintetiza a conceção objetiva da realidade que o eu lírico apresenta, uma realidade em que a aceitamos como ela é, estando de acordo total de como o Mundo é, em que usamos o sensacionismo para apreciar, admirar e deambular por este Mundo (o poema remete novamente para o uso do verbo \u201Colhar\u201D para exprimir esta ideia).",
       order: 2,
     },
     {
@@ -92,20 +92,36 @@ export class MemStorage implements IStorage {
       stanzaIndex: 10,
       questionLabel: "Interpretação",
       questionText: "d) Contradição",
-      answerText: "Adicionalmente, está presente uma contradição entre esta e a segunda estrofe. Nessa estrofe, o eu lírico dita que usa os sentidos (com destaque para a visão) para usufruir das sensações que o Mundo tem a oferecer sem pensar sobre o assunto. Mas na terceira estrofe o poeta apresenta um sentimento específico, o amor e afirma que \n“Porque quem ama nunca sabe o que ama\nNem sabe porque ama, nem o que é amar…”\nestando assim a definir um sentimento — um ato racional — mostrando assim a contradição presente com a estrofe anterior onde qualquer racionalização é desprezada,",
+      answerText: "Adicionalmente, está presente uma contradição entre esta e a segunda estrofe. Nessa estrofe, o eu lírico dita que usa os sentidos (com destaque para a visão) para usufruir das sensações que o Mundo tem a oferecer sem pensar sobre o assunto. Mas na terceira estrofe o poeta apresenta um sentimento específico, o amor e afirma que \n\u201CPorque quem ama nunca sabe o que ama\nNem sabe porque ama, nem o que é amar\u2026\u201D\nestando assim a definir um sentimento \u2014 um ato racional \u2014 mostrando assim a contradição presente com a estrofe anterior onde qualquer racionalização é desprezada,",
       order: 4,
     },
     {
       id: 9,
       stanzaIndex: 11,
-      questionLabel: "Análise",
-      questionText: "Análise da Estrofe 1",
-      answerText: "Nesta primeira estrofe, o sujeito poético define desde logo a sua forma de estar no mundo. Ao dizer “O meu olhar é nítido como um girassol”, recorre a uma comparação que sublinha a clareza, a simplicidade e a naturalidade do seu olhar. Tal como o girassol se orienta naturalmente para a luz, também o eu poético olha a realidade sem filtros intelectuais ou simbólicos.\n\nQuando afirma “Tenho o costume de andar pelas estradas”, surge a deambulação como um elemento essencial da sua visão. O ato de caminhar não é apenas físico: é através do movimento que o sujeito poético se expõe ao mundo. Ao andar, ele vê; e ao ver, constrói a sua relação direta com a realidade. A visão nasce do contacto contínuo com o espaço percorrido, não da reflexão parada.\n\nA enumeração “olhando para a direita e para a esquerda, / E de vez em quando olhando para trás” mostra uma observação total e aberta. Esta deambulação permite-lhe uma visão múltipla e completa: nada é ignorado, tudo pode ser visto. Assim, ver e andar estão intimamente ligados, porque o conhecimento do mundo resulta da experiência sensorial do percurso, e não de uma análise abstrata.\n\nQuando o sujeito poético afirma “E o que vejo a cada momento / É aquilo que nunca antes eu tinha visto”, reforça-se a ideia de que cada passo gera uma nova perceção. O movimento constante faz com que cada visão seja inédita, mesmo em lugares já percorridos. Caminhar é, portanto, condição para a renovação do olhar.\n\nPor fim, “E eu sei dar por isso muito bem…” revela a consciência dessa ligação entre visão e deambulação. O eu poético sabe que é através do andar, do olhar atento e do contacto direto com o mundo que apreende a realidade tal como ela é.",
+      questionLabel: "Interpretação",
+      questionText: "2. a) A Deambulação e a Visão",
+      answerText: "Quando afirma “Tenho o costume de andar pelas estradas”, surge a deambulação como um elemento essencial da sua visão. O ato de caminhar não é apenas físico: é através do movimento que o sujeito poético se expõe ao mundo. Ao andar, ele vê; e ao ver, constrói a sua relação direta com a realidade. A visão nasce do contacto contínuo com o espaço percorrido, não da reflexão parada.",
       order: 1,
-    }
+    },
+    {
+      id: 11,
+      stanzaIndex: 11,
+      questionLabel: "Interpretação",
+      questionText: "2. e) Recurso expressivo e Significado",
+      answerText: "O recurso expressivo é uma comparação e o significado do sujeito poético estar a comparar o seu olhar como a nitidez de um girassol é o facto do girassol ter um \"olhar\" nitido só para o sol e sem pensar em mais nada e o sujeito poético compara isso com o seu olhar para a natureza",
+      order: 2,
+    },
+    {
+      id: 12,
+      stanzaIndex: 11,
+      questionLabel: "Interpretação",
+      questionText: "2. f) Aspetos Formais",
+      answerText: "O poema é escrito em verso livre, sem métrica regular nem esquema de rimas fixo. Os versos têm extensão variável, o que dá um ritmo mais natural e próximo da fala.\n\nA linguagem é simples, clara e objetiva, com vocabulário acessível e frases maioritariamente declarativas. Há poucos recursos expressivos complexos, destacando-se sobretudo a comparação no primeiro verso (“nítido como um girassol”) e algumas repetições que reforçam ideias.\n\nNo geral, a simplicidade formal acompanha a visão de Caeiro: uma poesia direta, sem ornamentação, que procura mostrar a realidade tal como é.",
+      order: 3,
+    },
   ];
   private manuscripts: Manuscript[] = [];
-  private currentIdAnalysis = 11;
+  private currentIdAnalysis = 13;
   private currentIdManuscript = 1;
 
   async getAnalysisItems(): Promise<AnalysisItem[]> {
